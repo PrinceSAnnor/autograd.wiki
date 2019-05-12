@@ -11,7 +11,7 @@ After cloning the repo, **CREATE A BRANCH** with your **initials** and **issue n
 
 Issue #1: Write a script that grades assignment 1 in Java.
 
-The branch I'll be creating to work on will be 'skb/1' since my initials are S.K.B. and I'm working on issue #1
+The branch I'll be creating to work on will be 'psa/1' since my initials are P.S.A. (Prince Steven Annor) and I'm working on issue #1
 
 All your work and additions will be made in the branch.
 
