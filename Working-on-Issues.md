@@ -9,7 +9,7 @@ After assigning yourself to an issue, clone the latest version of the repo or do
 After cloning the repo, **CREATE A BRANCH** with your **initials** and **issue number** following this simple example:
 
 
-Issue #1: Write a script that grades assignment 1 in Java.
+Issue #1: Write a script that grades assignment 1 in Processing/Java.
 
 The branch I'll be creating to work on will be 'psa/1' since my initials are P.S.A. (Prince Steven Annor) and I'm working on issue #1
 
