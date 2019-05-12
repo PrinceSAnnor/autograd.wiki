@@ -17,3 +17,5 @@ All your work and additions will be made in the branch.
 
 ## After working on the issue
 Push your finished work to your branch on GitHub and create a PULL REQUEST without merging it.
+
+Visit the 'Projects' tab and move your completed issue from 'In progress' to 'Done'
