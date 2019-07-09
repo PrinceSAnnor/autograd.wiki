@@ -1,4 +1,4 @@
-## Creating and using an instance of AutoGrad.py
+## Creating and using an instance of AutoGrad.py for SHEETS issue
 
 IMPORTANT: If this is your first time using AutoGrad, kindly make sure you have installed all module requirements from ```requirements.txt```
 
@@ -34,3 +34,37 @@ sheets = Sheets()
 
 Use Sheets.py and/or *gspread* to create a new Sheet with the names. 
 Add columns to hold marks for assignments 1 through to 4 as well as first resubmissions.
+
+
+***
+
+## Working with the modules individually.
+
+You can test/work with the individual modules separately during development.
+
+For eg. in Issue #75 on returning a grade, we can test using ```classroom/modules/Teacher.py```
+
+### Step 1: Create an instance of Teacher.py 
+
+Let's say test.py is in the root dir.
+```
+from classroom.modules.Teacher import Teacher
+
+a = Teacher() # Create and connect to Google
+api = a.get_instance() # Get instance so you can do the raw Google API calls
+
+# make raw API calls. eg ..
+results = api.courses().list(pageSize=10).execute()
+print(results)
+
+```
+
+### Step 2:  Returning results
+
+Return a new grade for this person's results using these details and the [Google Classroom API](https://developers.google.com/classroom)
+
+```
+submissionId Cg4I6s_I5ocBEMKM-8yJAQ
+userId 100502606489466634143
+courseId 36325932193
+```
