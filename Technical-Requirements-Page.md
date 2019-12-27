@@ -1,5 +1,5 @@
 # Important features for AutoGrad 2.0 design
-The requirements on this page are progressive requirements, meaning we don't have to be rigid but try to implement them as much as possible.
+These are progressive requirements, meaning we don't have to be rigid but try to implement them as much as possible.
 
 Identify features by these tags -> [Processing] or [Python], AutoGrad Core for core features/requirements in Processing and [Python] for the features in the Python interface.
 
