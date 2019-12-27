@@ -1,70 +1,28 @@
-## Creating and using an instance of AutoGrad.py for SHEETS issue
+# Important features for AutoGrad 2.0 design
+The requirements on this page are progressive requirements, meaning we don't have to be rigid but try to implement them as much as possible.
 
-IMPORTANT: If this is your first time using AutoGrad, kindly make sure you have installed all module requirements from ```requirements.txt```
+Identify features by these tags -> [Processing] or [Python], AutoGrad Core for core features/requirements in Processing and [Python] for the features in the Python interface.
 
-### Step 1: Create a new file and import AutoGrad class into it. 
+## Highlights
+1. Testability - Should be able to test individual functions or methods with dummy data.
 
-Eg. In test.py
+2. Documentation - Possibly supply docstring or some comment explaining what the function or method does.
 
-```from modules.AutoGrad import AutoGrad```
+3. Composability - Use functions/methods that are not tightly coupled (eg. a function that instantiates an object inside of it) and as and where necessary.
 
-### Step 2: Create an instance of AutoGrad
+## General Features
+1. [Processing] - Use one file for common utility functions and methods instead of duplicating them across the assignments.
+ 
 
-```a = AutoGrad()```
+## Specific Features
+# Assignment 1
 
-### Step 3: Use load_names_from_csv() method to get all the names from the CSV
+# Assignment 2
 
-NOTE: The CSV for the class should be in ```assets/students-details```
-Also load_names_from_csv() takes one argument which is the name of the file.
+# Assignment 3
 
-```
-done = a.load_names_from_csv('SuaCode Africa 1')
-if done:
-    print("done")
-```
+# Assignment 4 
 
-Eg. ```load_names_from_csv('SuaCode Africa 1')``` will load from ```assets/students-details/SuaCode Africa 1.csv``` into the class and will be attached to a name-ID pairs dictionary on the class called **self.names_vs_ids.**
+# Assignment 5
 
-### Step 4:  Use the Sheets abstraction (YOYO - You're on your own)
-```
-from modules.Sheets import Sheets
-
-sheets = Sheets()
-```
-
-Use Sheets.py and/or *gspread* to create a new Sheet with the names. 
-Add columns to hold marks for assignments 1 through to 4 as well as first resubmissions.
-
-
-***
-
-## Working with the modules individually.
-
-You can test/work with the individual modules separately during development.
-
-For eg. in Issue #75 on returning a grade, we can test using ```classroom/modules/Teacher.py```
-
-### Step 1: Create an instance of Teacher.py 
-
-Let's say test.py is in the root dir.
-```
-from classroom.modules.Teacher import Teacher
-
-a = Teacher() # Create and connect to Google
-api = a.get_instance() # Get instance so you can do the raw Google API calls
-
-# make raw API calls. eg ..
-results = api.courses().list(pageSize=10).execute()
-print(results)
-
-```
-
-### Step 2:  Returning results
-
-Return a new grade for this person's results using these details and the [Google Classroom API](https://developers.google.com/classroom)
-
-```
-submissionId Cg4I6s_I5ocBEMKM-8yJAQ
-userId 100502606489466634143
-courseId 36325932193
-```
+# Assignment 6
